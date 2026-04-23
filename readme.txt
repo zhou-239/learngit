@@ -8,4 +8,4 @@ Git is free software.
 #git reset --hard commit_id 回退到指定版本
 #git log 查看提交历史
 #git reflog 查看所有命令历史
-123
+123456
