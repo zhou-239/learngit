@@ -39,13 +39,11 @@ ______________________________________________________
 要克隆⼀个仓库，⾸先必须知道仓库的地址，然后使用git clone命令克隆。
 Git⽀持多种协议，包括https，但通过ssh支持的原⽣git协议速度最快。
 
-<<<<<<< HEAD
 要关联⼀一个远程库，使⽤用命令git remote add origin git@server-name:path/repo-name.git；
 关联后，使⽤用命令git push -u origin master第⼀一次推送master分⽀支的所有内容；
 此后，每次本地提交后，只要有必要，就可以使⽤用命令git push origin master推送最新修
 改；
-0917&0412
-=======
+
 Git⿎励⼤量使用分支：
 查看分支：git branch
 创建分支：git branch name
@@ -55,4 +53,7 @@ Git⿎励⼤量使用分支：
 删除分支：git branch -d name
 
 0917 AND 0412
->>>>>>> featurel
+
+在Git⽆法⾃动合并分⽀时，就必须首先解决冲突。解决冲突后，再提交，合并完成。
+用git log --graph命令可以看到分⽀合并图
+
